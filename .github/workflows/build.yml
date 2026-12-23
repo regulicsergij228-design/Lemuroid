@@ -1,19 +1,2 @@
-name: Build APK
-on: [push, workflow_dispatch]
-jobs:
-  build:
-      runs-on: ubuntu-latest
-          steps:
-                - uses: actions/checkout@v4
-                        with:
-                                  submodules: recursive
-                                        - uses: actions/setup-java@v4
-                                                with:
-                                                          java-version: 17
-                                                                    distribution: temurin
-                                                                          - run: ./gradlew assembleDebu
-                                                                                - uses: actions/upload-artifa
-                                                                                        with:
-                                                                                                  name: Lemuroid-Debug
-                                                                                                            path: lemuroid-app/build/
-                                                                                                            
+{"name":"Build APK","on":["push","workflow_dispatch"],"jobs":{"build"...
+}}
